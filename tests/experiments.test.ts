@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { dedupe, experimentsFromPayload } from "../src/recorder/experiments";
+import { dedupe, experimentsFromPayload } from "../plugins/devBridge/src/recorder/experiments";
 
 describe("experimentsFromPayload", () => {
     it("reads top level experiment arrays", () => {

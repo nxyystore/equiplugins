@@ -2,7 +2,7 @@ import { Button } from "@components/Button";
 import { CodeBlock } from "@components/CodeBlock";
 import { Paragraph } from "@components/Paragraph";
 import { copyWithToast } from "@utils/discord";
-import { useEffect, useReducer } from "react";
+import { useEffect, useReducer } from "@webpack/common";
 
 import { formatTime, pluginLog } from "../log";
 import { clearAll, fluxRecorder, frameRecorder, httpRecorder } from "../recorder/state";

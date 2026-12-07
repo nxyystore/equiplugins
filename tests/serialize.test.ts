@@ -9,7 +9,7 @@ import {
     redactUrl,
     shouldReadResponseBody,
     stringifySafe
-} from "../src/recorder/serialize";
+} from "../plugins/devBridge/src/recorder/serialize";
 
 describe("redaction", () => {
     it("masks credential headers and keeps the rest", () => {

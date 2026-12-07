@@ -17,6 +17,7 @@
     "include": [
         "plugins/**/*.ts",
         "plugins/**/*.tsx",
+        "tests/**/*.ts",
         "dev-shims/**/*.d.ts",
         "vitest.config.ts"
     ]

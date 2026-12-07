@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { Recorder } from "../src/recorder/store";
+import { Recorder } from "../plugins/devBridge/src/recorder/store";
 
 interface Item {
     id: number;

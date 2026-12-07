@@ -168,9 +168,11 @@ npm test          # unit tests for the recorders, redaction, argument validation
 npm run typecheck # standalone typecheck against the shims in dev-shims/
 ```
 
-`dev-shims/equicord.d.ts` only exists so the plugin typechecks outside an
-Equicord checkout. Equicord's own tsconfig and real modules replace it when the
-folder is copied into `src/userplugins`.
+Tests live in `tests/` at the repository root, outside this folder, so copying
+`plugins/devBridge` into `src/userplugins` never drags `vitest` into Equicord's
+typecheck. Likewise `dev-shims/equicord.d.ts` only exists so the plugin
+typechecks outside an Equicord checkout; Equicord's own tsconfig and real
+modules replace it in the client.
 
 ## License
 

@@ -93,6 +93,18 @@ declare module "@webpack/common" {
     export const Alerts: any;
     export const showToast: (opts: any) => void;
     export const useStateFromStores: any;
+
+    export const React: {
+        createElement: (...args: any[]) => any;
+        Fragment: any;
+        [key: string]: any;
+    };
+    export const useEffect: (effect: () => void | (() => void), deps?: readonly unknown[]) => void;
+    export const useReducer: <S, A>(reducer: (state: S, action: A) => S, initial: S) => [S, (action: A) => void];
+    export const useState: <S>(initial: S | (() => S)) => [S, (value: S | ((prev: S) => S)) => void];
+    export const useRef: <T>(initial: T) => { current: T };
+    export const useMemo: <T>(factory: () => T, deps?: readonly unknown[]) => T;
+    export const useCallback: <T extends (...args: any[]) => any>(callback: T, deps?: readonly unknown[]) => T;
 }
 
 declare module "@webpack" {

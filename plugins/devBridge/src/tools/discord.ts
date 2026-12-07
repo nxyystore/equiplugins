@@ -48,9 +48,10 @@ function guildChannels(guildId: string): any[] {
 
 function cachedMessages(channelId: string): any[] {
     try {
-        const messages = MessageStore.getMessages(channelId);
+        const messages: any = MessageStore.getMessages(channelId);
         if (!messages) return [];
         if (typeof messages.toArray === "function") return messages.toArray();
+        if (Array.isArray(messages._array)) return messages._array;
         if (messages._map) return Object.values(messages._map);
         if (Array.isArray(messages)) return messages;
     } catch {

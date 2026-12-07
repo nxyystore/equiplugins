@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { bool, int, oneOf, optionalSnowflake, snowflake, text, textArray, ToolError } from "../src/args";
+import { bool, int, oneOf, optionalSnowflake, snowflake, text, textArray, ToolError } from "../plugins/devBridge/src/args";
 
 describe("args", () => {
     it("accepts snowflakes only", () => {

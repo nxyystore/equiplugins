@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 
-import { McpServer, type McpToolDescriptor } from "../src/mcp";
+import { McpServer, type McpToolDescriptor } from "../plugins/devBridge/src/mcp";
 
 const TOKEN = "t".repeat(64);
 const MODERN = "2026-07-28";
