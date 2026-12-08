@@ -127,7 +127,7 @@ export default definePlugin({
     name: "DevBridge",
     description:
         "Exposes the running Discord client to AI agents over a local MCP server: messages as you, a request inspector, raw gateway frames, Flux events and experiment assignments.",
-    authors: [{ name: "outcome", id: 0n }],
+    authors: [{ name: "nxyy", id: 1294504099965829205n }],
     settings,
     runTool,
     settingsAboutComponent: () => <SettingsPanel />,
